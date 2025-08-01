@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>The Admin Media Concept Website</title>
-    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="main.css" />
     <link rel="icon" type="png" href="THE-ADMIN-MEDIA-CONCEPT-NEW-LOGO - Copy.png">
     <style>
         body {
@@ -75,14 +75,14 @@
     <script>
         // Redirect to homepage after 2 seconds
         setTimeout(function() {
-            window.location.href = 'pages/homepage.html';
+            window.location.href = 'homepage.html';
         }, 2000);
         
         // Fallback redirect in case of any issues
         window.addEventListener('load', function() {
             setTimeout(function() {
                 if (window.location.pathname.endsWith('index.html') || window.location.pathname.endsWith('/')) {
-                    window.location.href = 'pages/homepage.html';
+                    window.location.href = 'homepage.html';
                 }
             }, 3000);
         });
